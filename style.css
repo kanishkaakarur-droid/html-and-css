@@ -1,0 +1,75 @@
+body {
+    display: flex;
+    background-color: violet;
+    margin: 0ch;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.calculator {
+    background-color: rgb(205, 255, 207);
+    border-radius: 50px;
+    width: 250px;
+    height: auto;
+    padding: 20px;
+    box-shadow: brown;
+    text-align: center;
+    color: white;
+}
+.dispay {
+    background-color: brown;
+    width: 300px;
+    height: 600px;
+    margin-bottom: 15px
+    border-radius: 5px;
+    text-align: :right;
+    padding: 10px;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    grid-gap: 10px;
+
+}
+.buttons button {
+    border: orchid;
+    width: 50px;
+    height: 55px;
+    cursor: pointer
+    font-size: 10px;
+    border-radius: 30px;
+    background-color: pink;
+    color: black;
+    transition: background-color 1s;
+}
+.buttons button:hover {
+    background-color :indianred;
+}
+.buttons .clear {
+    background-color: skyblue;
+}
+.buttons .clear:hover {
+    background-color: blue;
+}
+.buttons .delete {
+    background: cornflowerblue;
+}
+.buttons .delete:hover {
+    background-color:palevioletred;
+}
+.buttons .operator {
+    background-color: lightskyblue;
+}
+.buttons .operator:hover {
+    background-color: rgb(144, 42, 165);
+}
+.buttons .equal {
+    background-color: lightgreen;
+}
+.buttons .equal:hover {
+    background-color: green;
+}
+.buttons .zero {
+    grid-column: span2;
+}
